@@ -15,6 +15,11 @@ in-engine plugin — architect picks at v1 design). Humans primary;
 agents support every stream except engineering where agents can also
 create.
 
+## Decisions
+
+- **Form-factor: Claniel-style standalone** (see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md))
+  — ds-a8c9 / P0 #1.
+
 ## Goals
 
 - Three role-streams scoped + tooled: artists, designers, engineers.

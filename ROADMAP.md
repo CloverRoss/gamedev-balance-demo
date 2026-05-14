@@ -53,11 +53,18 @@ approve → write).
 
 **Filing:** `idea: conversational designer UX v1 (mg-5349 P0 #4)`
 
-### 5. Designer-stream agent role-fit + safety boundaries
+### 5. Designer-stream agent role-fit + safety boundaries — SHIPPED
 Designer agents SUPPORT, not CREATE. Document the support shape
 (suggest edits, validate inputs, surface conflicts) + the
 hard-rejection list (anything that touches deploy / publish / write
 to gamedev master). Mirror auto-budget threat-brief discipline.
+
+**Decision:** allowlist (5 actions) + hard-reject list (8 forbidden
+classes) + 90-day audit trail + per-class override flags — see
+[docs/DESIGNER_SAFETY.md](docs/DESIGNER_SAFETY.md) (ds-8308).
+designer-cli (mg-f8c2) already complies by construction.
+
+**P0 v1 of mg-5349 COMPLETE.** All 5 P0 items shipped.
 
 **Filing:** `idea: designer agent role-fit + safety (mg-5349 P0 #5)`
 

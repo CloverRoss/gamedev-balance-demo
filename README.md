@@ -23,6 +23,9 @@ create.
   — ds-4501 / P0 #2.
 - **Designer task taxonomy: 7 canonical tasks** (see [docs/DESIGNER_TASKS.md](docs/DESIGNER_TASKS.md))
   — ds-fc22 / P0 #3.
+- **Designer agent safety boundaries** (see [docs/DESIGNER_SAFETY.md](docs/DESIGNER_SAFETY.md))
+  — ds-8308 / P0 #5. Allowlist + hard-reject list + audit trail +
+  per-class override.
 
 ## Goals
 

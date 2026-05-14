@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Added docs/DESIGNER_SAFETY.md. Designer agent allowlist (5 actions)
+  + hard-reject list (8 forbidden classes) + 90-day audit trail format
+  + per-class override mechanism. Designer-cli (mg-f8c2) already
+  complies; P1 adds code enforcement + audit log. Closes mg-5349 P0 v1.
+  (ds-8308 / mg-5349 P0 #5)
 - P0 #4 SHIPPED via fork
   [gamedev-balance-demo](https://github.com/CloverRoss/gamedev-balance-demo)
   (PR [#1](https://github.com/CloverRoss/gamedev-balance-demo/pull/1)).

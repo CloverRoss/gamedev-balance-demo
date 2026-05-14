@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Revised docs/FORM_FACTOR.md per ds-5cb7 framework clarification
+  (Claniel = different initiative, not gamedev-pipeline substrate).
+  v1 CLI substrate; UI substrate decision deferred. Original options
+  table kept for historical context. (mg-5349 P0 #1 retro-fix)
 - Added docs/DESIGNER_SAFETY.md. Designer agent allowlist (5 actions)
   + hard-reject list (8 forbidden classes) + 90-day audit trail format
   + per-class override mechanism. Designer-cli (mg-f8c2) already

@@ -3,15 +3,35 @@
 mg-id: mg-5349 P0 #1
 Design: ds-a8c9 (auto-approved 2026-05-14)
 
-## 1. Decision
+## 1. Decision (revised 2026-05-14): CLI / TUI for v1; UI substrate deferred
 
-**Claniel-style standalone for v1.**
+The original "Claniel-style standalone" framing conflated two
+unrelated initiatives: **gamedev-pipeline** (PC-LOCAL dev tooling
+driving local-dev → prod for game dev) and the **Claniel-pattern**
+PC-independent DO/Robin direction (mg-79e8). Those share neither
+codebase, deployment model, nor design philosophy beyond
+"agent-assisted development workflow."
 
-The v1 conversational interface for gamedev-pipeline will reuse
-Clover's existing Claniel chat app codebase (`~/DUGLocal/claniel/`)
-as the front-end surface.
+Revised framing:
+
+- **v1 substrate: CLI / TUI** (per ds-5cb7 + mg-f8c2 designer-cli
+  ship).
+- **Future UI substrate: deferred** until the designer workflow is
+  proven. The decision at that point is about local-dev-tool
+  ergonomics (CLI vs web vs native macOS) — NOT "extend Claniel."
+
+Sections 3-6 below reflect the original (now-superseded) rationale
+and are kept for historical context. See ds-5cb7 for the v1 CLI
+substrate decision + rationale.
 
 ## 2. Options surveyed
+
+> **Note (2026-05-14)**: Options A (Claniel-style) and C
+> (in-engine plugin) were initially considered, but the
+> Claniel-style framing was a brain-dump artifact (Claniel = a
+> different initiative, not a substrate gamedev-pipeline can
+> extend). v1 ships as CLI per ds-5cb7. Table preserved below
+> for historical context.
 
 ### Option A — Claniel-style standalone (PICKED)
 - Reuses Clover's existing Claniel chat app codebase.

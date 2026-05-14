@@ -18,11 +18,13 @@ rollback path, and cost-of-migration estimate. No code — decision doc.
 
 **Filing:** `idea: form-factor decision for gamedev-pipeline (mg-5349 P0 #1)`
 
-### 2. Baseline-fork dependency-management model
+### 2. Baseline-fork dependency-management model — SHIPPED
 How do per-game forks of gamedev-pipeline consume baseline updates?
 Options: git subtree, git submodule, package-manager registry, vendoring.
 Architect picks one + documents the upgrade procedure. No fork yet —
 just the model + procedure.
+
+**Decision:** fork-with-upstream-remote — see [docs/FORK_MODEL.md](docs/FORK_MODEL.md) (ds-4501).
 
 **Filing:** `idea: baseline-fork dependency model for gamedev-pipeline (mg-5349 P0 #2)`
 

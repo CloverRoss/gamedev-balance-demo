@@ -19,6 +19,8 @@ create.
 
 - **Form-factor: Claniel-style standalone** (see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md))
   — ds-a8c9 / P0 #1.
+- **Fork model: fork-with-upstream-remote** (see [docs/FORK_MODEL.md](docs/FORK_MODEL.md))
+  — ds-4501 / P0 #2.
 
 ## Goals
 

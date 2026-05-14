@@ -1,0 +1,16 @@
+name,type,damage,hp,mana_cost
+Fireball,fire,30,0,10
+Ice Lance,ice,25,0,8
+Dragon's Breath,fire,80,0,30
+Heal,holy,0,40,15
+Greater Heal,holy,0,90,28
+Frostbite,ice,18,0,6
+Inferno,fire,55,0,22
+Lightning Bolt,lightning,40,0,14
+Chain Lightning,lightning,28,0,18
+Arcane Missile,arcane,15,0,4
+Arcane Blast,arcane,60,0,25
+Blizzard,ice,45,0,20
+Holy Smite,holy,35,0,12
+Cinder,fire,10,0,3
+Mana Shield,arcane,0,25,10

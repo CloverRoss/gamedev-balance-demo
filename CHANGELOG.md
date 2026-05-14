@@ -1,6 +1,14 @@
 # Changelog
 
-## Unreleased
+## v1 — designer-cli for balance-sheet authoring
+
+- Added `designer/cli.py` + `designer/prompts/balance.md` +
+  `balance.csv` + `tests/test_balance_cli.py` + `docs/DESIGNER_V1.md`.
+- Single-pass agent-assisted-edit flow (intent → diff → approve →
+  write) on the CLI substrate per ds-5cb7. First substantive code
+  task for gamedev-pipeline. (ds-5cb7 / mg-5349 P0 #4)
+
+## Inherited from baseline (gamedev-pipeline)
 
 - Added docs/DESIGNER_TASKS.md. 7 canonical designer tasks per Vision
   (data manipulators / pipeline entry): balance, spawn, loot, content

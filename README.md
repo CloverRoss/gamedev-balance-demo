@@ -5,7 +5,9 @@ supporting three role-streams: artists (data producers), designers
 (data manipulators / pipeline entry), engineers (system creators).
 
 mg-id: mg-5349
-Status: Ready for Kickoff 2026-05-14 — awaiting Clover kickoff verb
+Status: In Progress 2026-05-14 — P0 v1 ALL SHIPPED (5/5: form-factor,
+fork-model, designer tasks, designer-cli demo, designer safety).
+P1 cascade in progress.
 
 ## Vision
 

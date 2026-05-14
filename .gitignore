@@ -21,3 +21,6 @@ build/
 *.env.local
 *.token
 *.session
+
+# pogo runtime artifacts
+.pogo/

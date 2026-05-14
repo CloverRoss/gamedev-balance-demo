@@ -21,6 +21,8 @@ create.
   — ds-a8c9 / P0 #1.
 - **Fork model: fork-with-upstream-remote** (see [docs/FORK_MODEL.md](docs/FORK_MODEL.md))
   — ds-4501 / P0 #2.
+- **Designer task taxonomy: 7 canonical tasks** (see [docs/DESIGNER_TASKS.md](docs/DESIGNER_TASKS.md))
+  — ds-fc22 / P0 #3.
 
 ## Goals
 

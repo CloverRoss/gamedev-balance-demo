@@ -28,11 +28,13 @@ just the model + procedure.
 
 **Filing:** `idea: baseline-fork dependency model for gamedev-pipeline (mg-5349 P0 #2)`
 
-### 3. Designer role-stream task taxonomy
+### 3. Designer role-stream task taxonomy — SHIPPED
 What does the designer DO day-to-day? Director's vision says
 "data manipulators / pipeline entry". Architect enumerates 5-10
 canonical designer tasks (e.g., spawn-table editing, balance-sheet
 authoring, content-config tuning) with input/output examples.
+
+**Decision:** 7 canonical designer tasks — see [docs/DESIGNER_TASKS.md](docs/DESIGNER_TASKS.md) (ds-fc22).
 
 **Filing:** `idea: designer role-stream task taxonomy (mg-5349 P0 #3)`
 

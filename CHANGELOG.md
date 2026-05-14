@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Added docs/DESIGNER_TASKS.md. 7 canonical designer tasks per Vision
+  (data manipulators / pipeline entry): balance, spawn, loot, content
+  config, item, encounter, quest-data. Each with input/output example.
+  Provides candidate surface for P0 #4 conversational UX prototype.
+  (ds-fc22 / mg-5349 P0 #3)
 - Added docs/FORK_MODEL.md. v1 fork model: standard git
   fork-with-upstream-remote (`gh repo fork` + `git pull upstream`).
   Rationale: solo-dev simplicity, whole-repo inheritance, familiar

@@ -38,11 +38,18 @@ authoring, content-config tuning) with input/output examples.
 
 **Filing:** `idea: designer role-stream task taxonomy (mg-5349 P0 #3)`
 
-### 4. Conversational UX prototype for one designer task
+### 4. Conversational UX prototype for one designer task — SHIPPED
 Pick the smallest taxonomy item from P0 #3. Build a minimum-viable
 conversational flow (input → agent-assisted-edit → output → human
 review). Use the form-factor from P0 #1. Ship to a private fork that
 Clover can exercise.
+
+**Decision:** CLI substrate; balance-sheet authoring as v1 task — see
+ds-5cb7. Shipped via fork
+[CloverRoss/gamedev-balance-demo](https://github.com/CloverRoss/gamedev-balance-demo)
+(PR [#1](https://github.com/CloverRoss/gamedev-balance-demo/pull/1)).
+Single-pass agent-assisted edit on `balance.csv` (intent → diff →
+approve → write).
 
 **Filing:** `idea: conversational designer UX v1 (mg-5349 P0 #4)`
 

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- P0 #4 SHIPPED via fork
+  [gamedev-balance-demo](https://github.com/CloverRoss/gamedev-balance-demo)
+  (PR [#1](https://github.com/CloverRoss/gamedev-balance-demo/pull/1)).
+  v1 designer-cli for balance-sheet authoring on the CLI substrate.
+  ROADMAP P0 #4 marked SHIPPED with link to fork. (ds-5cb7 / mg-5349 P0 #4)
 - Added docs/DESIGNER_TASKS.md. 7 canonical designer tasks per Vision
   (data manipulators / pipeline entry): balance, spawn, loot, content
   config, item, encounter, quest-data. Each with input/output example.

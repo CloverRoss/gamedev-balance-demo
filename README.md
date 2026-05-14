@@ -1,67 +1,46 @@
-# Game Dev Pipeline
+# gamedev-balance-demo
 
-Conversational interface (NOT Discord) over Clover's gamedev pipeline
-supporting three role-streams: artists (data producers), designers
-(data manipulators / pipeline entry), engineers (system creators).
+v1 prototype for the **balance-sheet authoring** designer task.
+First substantive code shipped from gamedev-pipeline (mg-5349 P0 #4).
 
-mg-id: mg-5349
-Status: Ready for Kickoff 2026-05-14 — awaiting Clover kickoff verb
+See [docs/DESIGNER_V1.md](docs/DESIGNER_V1.md) for the walkthrough.
 
-## Vision
+mg-id: mg-5349 P0 #4
+Design: ds-5cb7 (approved 2026-05-14)
+Upstream: [CloverRoss/gamedev-pipeline](https://github.com/CloverRoss/gamedev-pipeline)
 
-Conversational, non-Discord interface for the gamedev pipeline.
-Form-factor open at kickoff (Claniel-style standalone / Slack tool /
-in-engine plugin — architect picks at v1 design). Humans primary;
-agents support every stream except engineering where agents can also
-create.
+## Quick start
 
-## Decisions
+```bash
+export ANTHROPIC_API_KEY=sk-ant-...
+pip install -r requirements.txt
+python designer/cli.py balance "buff fire damage by 15%"
+```
 
-- **Form-factor: Claniel-style standalone** (see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md))
-  — ds-a8c9 / P0 #1.
-- **Fork model: fork-with-upstream-remote** (see [docs/FORK_MODEL.md](docs/FORK_MODEL.md))
-  — ds-4501 / P0 #2.
-- **Designer task taxonomy: 7 canonical tasks** (see [docs/DESIGNER_TASKS.md](docs/DESIGNER_TASKS.md))
-  — ds-fc22 / P0 #3.
+The CLI shows a structured diff. Type `y` to write `balance.csv`.
 
-## Goals
+## What this demo proves
 
-- Three role-streams scoped + tooled: artists, designers, engineers.
-- Conversational UX, NOT Discord.
-- Agent role-fit per stream: support for artist + designer, full
-  create-parity for engineering.
-- Baseline gamedev-pipeline repo with fork-per-project workflow.
-- Unblocks mg-4075 Multiplayer World (the next gamedev project).
+The shape of the agent-assisted-edit flow per ds-5cb7:
 
-## Constraints + risks
+1. Designer states a natural-language intent.
+2. Agent (Anthropic API) returns a structured diff: per-cell
+   `{name, column, old_value, new_value}` edits.
+3. CLI prints the diff for review.
+4. Designer approves (y / n).
+5. On approve, CLI writes the CSV. On reject, nothing changes.
 
-- **Scope creep**: three role-streams in parallel could never ship.
-  Mitigation: architect scopes v1 to ONE stream first; **designer
-  recommended** (per director).
-- **Form-factor lock-in**: picking the conversational shell wrong
-  costs migration later. Mitigation: architect decides at v1 with
-  rollback documented.
-- **Baseline-fork dependency-management**: open architect problem
-  (how do forks pull baseline updates).
+## Repo layout
 
-## Acceptance criteria
+- `balance.csv` — sample data.
+- `designer/cli.py` — the CLI entrypoint.
+- `designer/prompts/balance.md` — system prompt + few-shot examples.
+- `tests/test_balance_cli.py` — unit tests (Anthropic client mocked).
+- `docs/DESIGNER_V1.md` — walkthrough + design notes.
 
-- Baseline gamedev-pipeline repo exists with fork workflow documented.
-- v1 ships tooling for ONE role-stream (designer recommended).
-- Conversational interface form-factor decided + v1 shipped.
-- Programmers have full polecat-author parity.
-- mg-4075 Multiplayer World unblocked (next-Project dependency).
+## Relationship to baseline
 
-## Out of scope
-
-- Building a specific game (mg-4075 handles that).
-- Engine-specific tooling at v1.
-- Generative asset AI.
-- Parallel 3-stream v1 (one stream first; others queue as P1/P2).
-
-## Roadmap
-
-Full canonical list with intent + Filing lines: [ROADMAP.md](ROADMAP.md).
-3-tier P0 / P1 / P2 structure scoping v1 around the designer
-role-stream first, with artist + engineer streams as follow-on tiers.
-Form-factor decision + baseline-fork model are gating P0 items.
+Sibling of `CloverRoss/gamedev-pipeline` via the
+`upstream`-remote pattern from
+[docs/FORK_MODEL.md](docs/FORK_MODEL.md). Improvements that belong
+upstream flow back via cross-repo PR.

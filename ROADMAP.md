@@ -70,10 +70,17 @@ designer-cli (mg-f8c2) already complies by construction.
 
 ## P1 — operational + next role-stream
 
-### 6. Artist role-stream task taxonomy + v1 tooling
+### 6. Artist role-stream task taxonomy + v1 tooling — SHIPPED
 Mirror of P0 #3 + #4 for the artist stream. Director's vision says
 "data producers". Architect picks one artist task; ships conversational
 flow.
+
+**Decision:** 7 canonical artist tasks — see [docs/ARTIST_TASKS.md](docs/ARTIST_TASKS.md) (ds-7c43).
+v1 task: asset-metadata authoring. Shipped via fork
+[CloverRoss/gamedev-balance-demo](https://github.com/CloverRoss/gamedev-balance-demo)
+alongside the designer CLI (`artist/cli.py` + `data/assets-metadata.json` +
+`docs/ARTIST_V1.md`). Same CLI substrate + safety boundary as designer
+(ds-5cb7 + ds-8308).
 
 **Filing:** `idea: artist role-stream task taxonomy + v1 (mg-5349 P1 #6)`
 

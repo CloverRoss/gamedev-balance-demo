@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Added docs/ARTIST_TASKS.md. 7 canonical artist tasks per Vision
+  (data producers): metadata, variants, bundles, atlas, audio cues,
+  animation timing, deprecation. Each with input/output example.
+  Mirrors DESIGNER_TASKS.md shape. v1 ships asset-metadata authoring
+  via fork gamedev-balance-demo (`artist/cli.py` alongside
+  `designer/cli.py`). Safety boundary inherits from DESIGNER_SAFETY.md
+  verbatim. ROADMAP P1 #6 marked SHIPPED. (ds-7c43 / mg-5349 P1 #6)
 - Revised docs/FORM_FACTOR.md per ds-5cb7 framework clarification
   (Claniel = different initiative, not gamedev-pipeline substrate).
   v1 CLI substrate; UI substrate decision deferred. Original options

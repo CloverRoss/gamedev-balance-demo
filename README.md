@@ -7,7 +7,7 @@ supporting three role-streams: artists (data producers), designers
 mg-id: mg-5349
 Status: In Progress 2026-05-14 — P0 v1 ALL SHIPPED (5/5: form-factor,
 fork-model, designer tasks, designer-cli demo, designer safety).
-P1 cascade in progress.
+P1 cascade in progress (P1 #6 artist taxonomy + v1 SHIPPED).
 
 ## Vision
 
@@ -28,6 +28,9 @@ create.
 - **Designer agent safety boundaries** (see [docs/DESIGNER_SAFETY.md](docs/DESIGNER_SAFETY.md))
   — ds-8308 / P0 #5. Allowlist + hard-reject list + audit trail +
   per-class override.
+- **Artist task taxonomy: 7 canonical tasks** (see [docs/ARTIST_TASKS.md](docs/ARTIST_TASKS.md))
+  — ds-7c43 / P1 #6. v1 ships asset-metadata authoring; safety
+  boundary inherits from DESIGNER_SAFETY.md verbatim.
 
 ## Goals
 

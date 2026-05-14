@@ -31,6 +31,10 @@ create.
 - **Artist task taxonomy: 7 canonical tasks** (see [docs/ARTIST_TASKS.md](docs/ARTIST_TASKS.md))
   — ds-7c43 / P1 #6. v1 ships asset-metadata authoring; safety
   boundary inherits from DESIGNER_SAFETY.md verbatim.
+- **Engineer agent CREATE parity** (see [docs/ENGINEER_PARITY.md](docs/ENGINEER_PARITY.md))
+  — ds-e7e0 / P1 #7. Engineer agents = polecats (existing pogo infra);
+  full create surface for fork code; no designer-style safety-class
+  system. Baseline merges still go via PR + review.
 
 ## Goals
 

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Added docs/ENGINEER_PARITY.md. Engineer agents = polecats (existing
+  pogo infra). CREATE parity for fork code (create / edit / delete /
+  test / commit / push / PR / changelog); baseline merges still go via
+  PR + Clover review. No designer-style safety-class system (per
+  Vision). Polecat template + discipline applies. First real
+  engineering task on a gamedev fork is the natural verification —
+  v1 is doc-only. ROADMAP P1 #7 marked SHIPPED. (ds-e7e0 / mg-5349 P1 #7)
 - Added docs/ARTIST_TASKS.md. 7 canonical artist tasks per Vision
   (data producers): metadata, variants, bundles, atlas, audio cues,
   animation timing, deprecation. Each with input/output example.

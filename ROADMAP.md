@@ -84,10 +84,18 @@ alongside the designer CLI (`artist/cli.py` + `data/assets-metadata.json` +
 
 **Filing:** `idea: artist role-stream task taxonomy + v1 (mg-5349 P1 #6)`
 
-### 7. Engineer role-stream agent CREATE parity
+### 7. Engineer role-stream agent CREATE parity — SHIPPED
 Engineering agents have full create-parity with polecat authors.
 Document the create boundary + verify polecat-style flow works on
 gamedev-pipeline forks (architect-design + polecat-execute path).
+
+**Decision:** Engineer agents = polecats; CREATE parity for fork code
+(create / edit / delete / test / commit / push / PR / changelog). No
+designer-style safety-class system (per Vision). Polecat template +
+discipline applies. Baseline merges still go via PR + Clover review.
+First real engineering task on a gamedev fork is the natural
+verification — see [docs/ENGINEER_PARITY.md](docs/ENGINEER_PARITY.md)
+(ds-e7e0).
 
 **Filing:** `idea: engineer role-stream CREATE parity (mg-5349 P1 #7)`
 

@@ -10,11 +10,11 @@ recommendation. Artist + engineer streams follow in P1/P2.
 ## P0 — must ship for v1 (designer role-stream MVP)
 
 ### 1. Form-factor decision + design-by-options brief — SHIPPED
-Architect surveys options (Claniel-style standalone / Slack tool /
+Architect surveys options (Python-CLI standalone / Slack tool /
 in-engine plugin / web app). Picks one for v1 with documented rationale,
 rollback path, and cost-of-migration estimate. No code — decision doc.
 
-**Decision:** Claniel-style standalone — see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md) (ds-a8c9).
+**Decision:** Python-CLI standalone — see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md) (ds-a8c9).
 
 **Filing:** `idea: form-factor decision for gamedev-pipeline (mg-5349 P0 #1)`
 

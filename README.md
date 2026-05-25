@@ -12,14 +12,14 @@ P1 cascade in progress (P1 #6 artist taxonomy + v1 SHIPPED).
 ## Vision
 
 Conversational, non-Discord interface for the gamedev pipeline.
-Form-factor open at kickoff (Claniel-style standalone / Slack tool /
+Form-factor open at kickoff (Python-CLI standalone / Slack tool /
 in-engine plugin — architect picks at v1 design). Humans primary;
 agents support every stream except engineering where agents can also
 create.
 
 ## Decisions
 
-- **Form-factor: Claniel-style standalone** (see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md))
+- **Form-factor: Python-CLI standalone** (see [docs/FORM_FACTOR.md](docs/FORM_FACTOR.md))
   — ds-a8c9 / P0 #1.
 - **Fork model: fork-with-upstream-remote** (see [docs/FORK_MODEL.md](docs/FORK_MODEL.md))
   — ds-4501 / P0 #2.

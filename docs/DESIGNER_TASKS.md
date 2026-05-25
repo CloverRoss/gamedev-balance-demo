@@ -101,5 +101,5 @@ Quest steps, rewards, prerequisites. Data-shape only — story content
 
 P0 #4 (conversational UX prototype) picks the smallest task from this
 list and builds a minimum-viable input → agent-assisted-edit → output
-→ human-review flow on top of the Claniel-style form-factor
+→ human-review flow on top of the Python-CLI form-factor
 ([docs/FORM_FACTOR.md](FORM_FACTOR.md)).

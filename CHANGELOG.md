@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.1 (2026-05-25) — Ocean migration
+- Decoupled "Claniel-style standalone" framing per pj-f225 / ds-f225. Form-factor decision content unchanged; renamed to "Python-CLI standalone" to remove Claniel cross-reference. Claniel is a separate eventual Product per an-0f0d revise.
+
 ## Unreleased
 
 - Added docs/ENGINEER_PARITY.md. Engineer agents = polecats (existing

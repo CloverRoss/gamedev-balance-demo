@@ -5,12 +5,11 @@ Design: ds-a8c9 (auto-approved 2026-05-14)
 
 ## 1. Decision (revised 2026-05-14): CLI / TUI for v1; UI substrate deferred
 
-The original "Claniel-style standalone" framing conflated two
-unrelated initiatives: **gamedev-pipeline** (PC-LOCAL dev tooling
-driving local-dev → prod for game dev) and the **Claniel-pattern**
-PC-independent DO/Robin direction (mg-79e8). Those share neither
-codebase, deployment model, nor design philosophy beyond
-"agent-assisted development workflow."
+The original "Python-CLI standalone" framing conflated v1
+substrate choice with a deferred UI-substrate decision (see Note
+in §2). The decision content stands — v1 ships as a Python-CLI
+standalone tool with a chat-style interface, running locally on
+Clover's Mac.
 
 Revised framing:
 
@@ -18,7 +17,7 @@ Revised framing:
   ship).
 - **Future UI substrate: deferred** until the designer workflow is
   proven. The decision at that point is about local-dev-tool
-  ergonomics (CLI vs web vs native macOS) — NOT "extend Claniel."
+  ergonomics (CLI vs web vs native macOS).
 
 Sections 3-6 below reflect the original (now-superseded) rationale
 and are kept for historical context. See ds-5cb7 for the v1 CLI
@@ -33,8 +32,7 @@ substrate decision + rationale.
 > extend). v1 ships as CLI per ds-5cb7. Table preserved below
 > for historical context.
 
-### Option A — Claniel-style standalone (PICKED)
-- Reuses Clover's existing Claniel chat app codebase.
+### Option A — Python-CLI standalone (PICKED)
 - Conversational by design (chat UI).
 - Clover owns it — she built it.
 - No external service dependency.
@@ -70,12 +68,12 @@ Locks v1 to a specific engine. Plugin SDK learning curve.
 **Cons:** build-from-scratch cost; new infra (web server, auth,
 deploy pipeline); hosting overhead for a solo project.
 
-## 3. Why Claniel wins for v1
+## 3. Why a Python-CLI standalone wins for v1
 
-1. **Fastest to v1**: existing codebase. P0 #4 (conversational
-   UX prototype for one designer task) plugs into Claniel's chat
-   surface — no new shell to build.
-2. **Owner control**: Clover built Claniel; she can change the
+1. **Fastest to v1**: existing chat-style scaffolding. P0 #4
+   (conversational UX prototype for one designer task) plugs into
+   a Python-CLI surface — no new shell to build.
+2. **Owner control**: Clover owns the v1 CLI; she can change the
    UI freely; no third-party API to maintain compat with.
 3. **Conversational-by-design**: chat UI is the natural fit for
    conversational gamedev-pipeline workflows.
@@ -86,13 +84,13 @@ deploy pipeline); hosting overhead for a solo project.
 
 ## 4. Rollback path
 
-If Claniel-style proves wrong post-v1:
+If the Python-CLI standalone proves wrong post-v1:
 
 1. **Decouple data layer from UI.** P0 #3 (designer task
    taxonomy) + P0 #4 (one task implementation) define a clean
-   designer-task API. The Claniel front-end is just one consumer
+   designer-task API. The v1 CLI front-end is just one consumer
    of that API.
-2. **Swap front-end.** Replace Claniel chat UI with web app or
+2. **Swap front-end.** Replace the v1 CLI UI with web app or
    in-engine plugin. The data layer + agent role-fit (P0 #5) stays.
 3. **Cost estimate.** ~2-3 weeks of work for the new front-end +
    wiring. Data + agent layers ~3-5 days of adaptation.
@@ -105,12 +103,12 @@ wrong, the rest survives.
 
 | Migration target           | Work estimate | Data compat        | User disruption       |
 |----------------------------|---------------|--------------------|-----------------------|
-| Claniel → Slack            | ~3 weeks      | High (chat → chat) | Medium (new UX)       |
-| Claniel → in-engine plugin | ~4-6 weeks    | Medium             | High (workflow shift) |
-| Claniel → web app          | ~3-4 weeks    | High (chat → chat) | Low (familiar pattern)|
-| Claniel → revised Claniel  | ~1-2 weeks    | Trivial            | Low                   |
+| v1 CLI → Slack             | ~3 weeks      | High (chat → chat) | Medium (new UX)       |
+| v1 CLI → in-engine plugin  | ~4-6 weeks    | Medium             | High (workflow shift) |
+| v1 CLI → web app           | ~3-4 weeks    | High (chat → chat) | Low (familiar pattern)|
+| v1 CLI → revised v1 CLI    | ~1-2 weeks    | Trivial            | Low                   |
 
-Cheapest pivot: stay in Claniel, iterate on UX.
+Cheapest pivot: stay on the v1 CLI, iterate on UX.
 
 ## 6. Out of scope
 

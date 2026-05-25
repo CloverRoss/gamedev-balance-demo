@@ -77,3 +77,9 @@ Full canonical list with intent + Filing lines: [ROADMAP.md](ROADMAP.md).
 3-tier P0 / P1 / P2 structure scoping v1 around the designer
 role-stream first, with artist + engineer streams as follow-on tiers.
 Form-factor decision + baseline-fork model are gating P0 items.
+
+## Ocean canonical (pj-f225 v0.1, 2026-05-25)
+
+> **Source of truth**: `git@github.com:CloverRoss/gamedev-balance-demo.git` (PUBLIC remote per pj-f225 R4 surfacing — visibility flip deferred to v1 Analysis). Ocean canonical write clone: `/opt/pogo/repos/gamedev-balance-demo/`. Land-side clones (under `~/DUGLocal/`) remain readable; Ocean is the write surface per pj-f225 Game Dev Pipeline v0.1 sign-off (2026-05-25). Mirrors the pj-3295 (Process Bible on git) + pj-ed5a (gh CLI + SSH-key droplet steward duties) pattern.
+>
+> **Three streams**: programming (Jet-assisted + solid; polecat = full-CREATE engineer surface per `docs/ENGINEER_PARITY.md`); design (per `docs/DESIGNER_TASKS.md` + `docs/DESIGNER_SAFETY.md` — v1+ tooling work); content / art (per `docs/ARTIST_TASKS.md` — v1 priority per Clover at an-0f0d Q4). All three defined here as load-bearing contracts; v0.1 ships migration-only, v1+ ships executable tooling per consumer signal.
